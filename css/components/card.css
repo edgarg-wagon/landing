@@ -1,0 +1,39 @@
+.cards {
+    display: flex;
+    justify-content: center;
+    padding: 60px 0px;
+}
+
+.card {
+    background: white;
+    text-align: left;
+    width: 380px; 
+    margin: 15px;
+    padding: 0;
+    box-shadow: 0px 20px 40px rgba(0, 71, 171, 0.05);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.card img {
+    width: 100%;
+    display: block;
+    height: 450px;
+    object-fit: cover;
+    transition: 0.6s;
+}
+
+.card:hover {
+    box-shadow: 0px 30px 60px rgba(0, 71, 171, 0.1);
+}
+
+
+
+.card h3 {
+    font-family: 'Prata', serif;
+    font-size: 24px;
+    padding: 30px;
+    margin: 0;
+    background: white;
+}

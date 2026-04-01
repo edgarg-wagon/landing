@@ -1,0 +1,15 @@
+.btn-cobalt {
+    background-color: #0047ab;
+    padding: 18px 40px;
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+    border-radius: 2px;
+    text-transform: uppercase;
+   
+}
+
+.btn-cobalt:hover {
+    background-color: #efa929;
+
+}
